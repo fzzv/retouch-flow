@@ -1,0 +1,26 @@
+{
+  "name": "retouch-flow",
+  "version": "0.0.1",
+  "private": true,
+  "description": "",
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "test:e2e": "turbo run test:e2e",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\""
+  },
+  "devDependencies": {
+    "@retouch-flow/eslint-config": "workspace:*",
+    "@retouch-flow/typescript-config": "workspace:*",
+    "prettier": "^3.2.5",
+    "turbo": "^2.8.11"
+  },
+  "packageManager": "pnpm@8.15.5",
+  "engines": {
+    "node": ">=18"
+  }
+}

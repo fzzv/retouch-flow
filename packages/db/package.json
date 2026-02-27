@@ -1,0 +1,49 @@
+{
+  "name": "@retouch-flow/db",
+  "version": "0.0.1",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "pnpm build --watch",
+    "build": "tsc -b -v",
+    "reset": "npx prisma migrate reset",
+    "migrate": "npx prisma migrate dev",
+    "generate:docs": "prisma generate",
+    "lint": "eslint \"{src,apps,libs,test}/**/*.ts\"",
+    "check-types": "tsc --noEmit"
+  },
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "files": [
+    "./dist/**"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/src/index.js",
+      "require": "./dist/src/index.js"
+    },
+    "./*": {
+      "import": "./dist/src/*.js",
+      "require": "./dist/src/*.js"
+    }
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.1.11",
+    "@nestjs/mapped-types": "*",
+    "@prisma/adapter-mariadb": "^7.4.1",
+    "@prisma/client": "^7.4.1",
+    "dotenv": "^17.3.1"
+  },
+  "devDependencies": {
+    "@retouch-flow/eslint-config": "workspace:*",
+    "@retouch-flow/typescript-config": "workspace:*",
+    "@types/node": "^22.19.3",
+    "prisma": "^7.4.1",
+    "ts-loader": "^9.4.3",
+    "ts-node": "^10.9.2",
+    "typescript": "5.5.4"
+  }
+}

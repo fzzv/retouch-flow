@@ -1,0 +1,6 @@
+{
+  "extends": "@retouch-flow/typescript-config/base.json",
+  "compilerOptions": {
+    "strictNullChecks": true
+  }
+}
