@@ -51,7 +51,7 @@ export default async function LocaleLayout({
   }
   setRequestLocale(locale);
   return (
-    <html lang={locale}>
+    <html lang={locale} data-theme="dark" className="scroll-smooth">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
         <NextIntlClientProvider>{children}</NextIntlClientProvider>
       </body>

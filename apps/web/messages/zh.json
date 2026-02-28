@@ -2,5 +2,61 @@
   "Metadata": {
     "title": "RetouchFlow",
     "description": "RetouchFlow 是一个可以使用 AI 来修图的应用"
+  },
+  "Landing": {
+    "Navbar": {
+      "features": "功能特色",
+      "howItWorks": "使用方法",
+      "login": "登录",
+      "getStarted": "开始使用"
+    },
+    "Hero": {
+      "title": "AI 驱动的照片修图",
+      "titleHighlight": "简单高效",
+      "subtitle": "使用专业级 AI 修图技术，轻松美化您的照片。上传、增强、下载 — 一切只需几秒。",
+      "cta": "开始修图",
+      "secondaryCta": "了解使用方法"
+    },
+    "BeforeAfter": {
+      "before": "修图前",
+      "after": "修图后"
+    },
+    "Features": {
+      "title": "强大功能",
+      "subtitle": "专业照片修图所需的一切工具",
+      "smartRetouch": "智能修图",
+      "smartRetouchDesc": "AI 自动检测并增强肤色、光线和色彩，呈现专业效果。",
+      "layerEditing": "图层编辑",
+      "layerEditingDesc": "使用多图层精细调整修图工作流程中的每一个细节。",
+      "lightning": "极速处理",
+      "lightningDesc": "秒级出图，告别漫长等待。我们的 AI 以极快速度处理照片。",
+      "colorCorrection": "色彩校正",
+      "colorCorrectionDesc": "高级 AI 色彩调整与校正，让您的照片更加生动出众。",
+      "versionHistory": "版本历史",
+      "versionHistoryDesc": "永不丢失您的作品。随时浏览并恢复任意历史编辑版本。",
+      "easySharing": "便捷分享",
+      "easySharingDesc": "直接分享修图作品，或导出为多种格式。"
+    },
+    "HowItWorks": {
+      "title": "使用方法",
+      "subtitle": "三个简单步骤，打造完美照片",
+      "step1Title": "上传",
+      "step1Desc": "上传任意常见格式的照片。支持拖拽或点击浏览上传。",
+      "step2Title": "增强",
+      "step2Desc": "AI 自动分析并增强您的照片。您也可以手动微调。",
+      "step3Title": "下载",
+      "step3Desc": "下载高分辨率的修图作品，随时分享或打印。"
+    },
+    "CTA": {
+      "title": "准备好美化您的照片了吗？",
+      "subtitle": "加入数千名信赖 RetouchFlow 的摄影师和创作者，获得专业级修图效果。",
+      "cta": "免费开始使用"
+    },
+    "Footer": {
+      "copyright": "© 2026 RetouchFlow. 保留所有权利。",
+      "privacy": "隐私政策",
+      "terms": "服务条款",
+      "contact": "联系我们"
+    }
   }
 }

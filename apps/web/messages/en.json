@@ -2,5 +2,61 @@
   "Metadata": {
     "title": "RetouchFlow",
     "description": "RetouchFlow is An application for photo editing using AI"
+  },
+  "Landing": {
+    "Navbar": {
+      "features": "Features",
+      "howItWorks": "How It Works",
+      "login": "Login",
+      "getStarted": "Get Started"
+    },
+    "Hero": {
+      "title": "AI-Powered Photo Retouching",
+      "titleHighlight": "Made Simple",
+      "subtitle": "Transform your photos with professional-grade AI retouching. Upload, enhance, and download — all in seconds.",
+      "cta": "Start Retouching",
+      "secondaryCta": "See How It Works"
+    },
+    "BeforeAfter": {
+      "before": "Before",
+      "after": "After"
+    },
+    "Features": {
+      "title": "Powerful Features",
+      "subtitle": "Everything you need for professional photo retouching",
+      "smartRetouch": "Smart Retouch",
+      "smartRetouchDesc": "AI automatically detects and enhances skin, lighting, and colors for professional results.",
+      "layerEditing": "Layer Editing",
+      "layerEditingDesc": "Work with multiple layers to fine-tune every detail of your retouching workflow.",
+      "lightning": "Lightning Fast",
+      "lightningDesc": "Get results in seconds, not hours. Our AI processes photos at blazing speed.",
+      "colorCorrection": "Color Correction",
+      "colorCorrectionDesc": "Advanced AI color grading and correction to make your photos pop.",
+      "versionHistory": "Version History",
+      "versionHistoryDesc": "Never lose your work. Browse and restore any previous version of your edits.",
+      "easySharing": "Easy Sharing",
+      "easySharingDesc": "Share your retouched photos directly or export in multiple formats."
+    },
+    "HowItWorks": {
+      "title": "How It Works",
+      "subtitle": "Three simple steps to perfect photos",
+      "step1Title": "Upload",
+      "step1Desc": "Upload your photo in any common format. Drag and drop or click to browse.",
+      "step2Title": "Enhance",
+      "step2Desc": "Our AI analyzes and enhances your photo automatically. Fine-tune with manual controls.",
+      "step3Title": "Download",
+      "step3Desc": "Download your retouched photo in high resolution, ready to share or print."
+    },
+    "CTA": {
+      "title": "Ready to Transform Your Photos?",
+      "subtitle": "Join thousands of photographers and creators who trust RetouchFlow for professional results.",
+      "cta": "Get Started for Free"
+    },
+    "Footer": {
+      "copyright": "© 2026 RetouchFlow. All rights reserved.",
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "contact": "Contact"
+    }
   }
 }
