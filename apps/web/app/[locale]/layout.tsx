@@ -4,6 +4,7 @@ import { NextIntlClientProvider, hasLocale, Locale } from 'next-intl';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
+import { AuthProvider } from '@/components/providers/AuthProvider';
 import localFont from 'next/font/local';
 import '../globals.css';
 
@@ -53,7 +54,9 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} data-theme="dark" className="scroll-smooth">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <NextIntlClientProvider>
+          <AuthProvider>{children}</AuthProvider>
+        </NextIntlClientProvider>
       </body>
     </html>
   );

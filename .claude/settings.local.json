@@ -4,7 +4,9 @@
       "Bash(ls:*)",
       "Bash(cd \"E:/other-project/retouch-flow\" && pnpm --filter web lint 2>&1)",
       "mcp__chrome-devtools__navigate_page",
-      "mcp__chrome-devtools__take_screenshot"
+      "mcp__chrome-devtools__take_screenshot",
+      "Bash(npx next:*)",
+      "Bash(node:*)"
     ]
   }
 }

@@ -3,6 +3,31 @@
     "title": "RetouchFlow",
     "description": "RetouchFlow is An application for photo editing using AI"
   },
+  "Auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "emailPlaceholder": "Enter your email",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "confirmPassword": "Confirm Password",
+    "confirmPasswordPlaceholder": "Enter your password again",
+    "name": "Name",
+    "namePlaceholder": "Enter your name (optional)",
+    "loginButton": "Login",
+    "registerButton": "Create Account",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "emailInvalid": "Please enter a valid email",
+    "passwordRequired": "Password is required",
+    "passwordMinLength": "Password must be at least 8 characters",
+    "passwordsNotMatch": "Passwords do not match",
+    "confirmPasswordRequired": "Please confirm your password",
+    "emailExists": "This email is already registered",
+    "loginFailed": "Invalid email or password",
+    "registerFailed": "Registration failed, please try again",
+    "unexpectedError": "An unexpected error occurred"
+  },
   "Landing": {
     "Navbar": {
       "features": "Features",

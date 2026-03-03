@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { cn } from '@retouch-flow/utils';
 import { Button } from '@retouch-flow/ui';
+import { Link } from '@/i18n/navigation';
 import LanguageSwitcher from './LanguageSwitcher';
 
 export default function Navbar() {
@@ -50,10 +51,14 @@ export default function Navbar() {
         {/* Actions */}
         <div className="flex items-center gap-2">
           <LanguageSwitcher />
-          <Button variant="ghost" size="sm">
-            {t('login')}
-          </Button>
-          <Button size="sm">{t('getStarted')}</Button>
+          <Link href="/login">
+            <Button variant="ghost" size="sm">
+              {t('login')}
+            </Button>
+          </Link>
+          <Link href="/login">
+            <Button size="sm">{t('getStarted')}</Button>
+          </Link>
         </div>
       </div>
     </nav>
