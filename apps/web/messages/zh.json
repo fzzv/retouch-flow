@@ -83,5 +83,83 @@
       "terms": "服务条款",
       "contact": "联系我们"
     }
+  },
+  "Projects": {
+    "title": "项目",
+    "search": "搜索项目...",
+    "tabs": {
+      "all": "全部项目",
+      "recent": "最近",
+      "favorites": "收藏",
+      "archived": "已归档"
+    },
+    "sort": {
+      "updatedAt": "最近修改",
+      "createdAt": "创建时间",
+      "name": "名称"
+    },
+    "status": {
+      "ready": "就绪",
+      "processing": "处理中",
+      "failed": "失败"
+    },
+    "card": {
+      "nodes": "{count} 个节点",
+      "lastOp": "最近: {operation}",
+      "noOp": "暂无操作记录"
+    },
+    "menu": {
+      "open": "打开",
+      "rename": "重命名",
+      "favorite": "添加收藏",
+      "unfavorite": "取消收藏",
+      "archive": "归档",
+      "unarchive": "取消归档",
+      "delete": "删除"
+    },
+    "createModal": {
+      "title": "新建项目",
+      "nameLabel": "项目名称",
+      "namePlaceholder": "请输入项目名称",
+      "coverLabel": "封面图片（可选）",
+      "coverHint": "支持 JPG、PNG 格式，最大 5MB。",
+      "create": "创建",
+      "cancel": "取消"
+    },
+    "deleteConfirm": {
+      "title": "删除项目",
+      "content": "确定要删除「{name}」吗？此操作无法撤销。",
+      "ok": "删除",
+      "cancel": "取消"
+    },
+    "renameModal": {
+      "title": "重命名项目",
+      "nameLabel": "项目名称",
+      "namePlaceholder": "请输入新名称",
+      "ok": "保存",
+      "cancel": "取消"
+    },
+    "empty": {
+      "title": "还没有项目",
+      "description": "创建你的第一个项目开始使用吧"
+    },
+    "emptySearch": {
+      "title": "未找到结果",
+      "description": "试试调整搜索条件或筛选器"
+    },
+    "sidebar": {
+      "workspace": "工作区",
+      "all": "全部项目",
+      "recent": "最近",
+      "favorites": "收藏",
+      "archived": "已归档",
+      "tags": "标签",
+      "comingSoon": "即将推出"
+    },
+    "navbar": {
+      "newProject": "新建项目",
+      "profile": "个人资料",
+      "logout": "退出登录"
+    }
   }
 }

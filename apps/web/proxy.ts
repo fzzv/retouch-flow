@@ -12,7 +12,7 @@ function isPublicPath(pathname: string): boolean {
   return publicPaths.includes(pathWithoutLocale);
 }
 
-export default function middleware(request: NextRequest) {
+export default function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   const loggedIn = request.cookies.get('logged_in')?.value;
 

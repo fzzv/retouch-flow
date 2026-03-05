@@ -5,7 +5,7 @@
  * - JSON / FormData 自动处理
  * - AbortController 超时控制
  * - Bearer token 自动注入
- * - 401 自动 refresh（去重并发）
+ * - 401 自动 refresh（仅在 access token 过期时触发；refresh 失败直接登出）
  */
 
 // ---------- Token 管理 ----------
@@ -18,6 +18,17 @@ export function setAccessToken(token: string | null) {
 
 export function getAccessToken() {
   return accessToken;
+}
+
+// ---------- 认证失败回调 ----------
+
+let authFailureHandler: (() => void) | null = null;
+
+/**
+ * 注册认证失败回调（refresh 失败时调用，用于清除状态 + 跳转登录页）
+ */
+export function setOnAuthFailure(handler: () => void) {
+  authFailureHandler = handler;
 }
 
 // ---------- 统一错误 ----------
@@ -58,7 +69,9 @@ async function doRefresh(): Promise<string | null> {
       });
 
       if (!res.ok) {
+        // refresh 失败（401/403 = refresh token 无效/过期）→ 直接登出
         setAccessToken(null);
+        authFailureHandler?.();
         return null;
       }
 
@@ -68,6 +81,7 @@ async function doRefresh(): Promise<string | null> {
       return token;
     } catch {
       setAccessToken(null);
+      authFailureHandler?.();
       return null;
     } finally {
       refreshPromise = null;
@@ -89,6 +103,9 @@ export async function httpClient<T>(
 
   // 构建 headers
   const headers = new Headers(customHeaders as HeadersInit);
+
+  // 记住本次请求时是否携带了 token（用于判断 401 是"token 过期"还是"未登录"）
+  const hadToken = !!accessToken;
 
   // Bearer token
   if (accessToken) {
@@ -148,16 +165,20 @@ export async function httpClient<T>(
   try {
     return await doFetch();
   } catch (err) {
-    // 401 自动 refresh（refresh 自身不重试）
+    // 仅在「本次请求携带了 token 且收到 401」时才尝试 refresh
+    // —— 说明 access token 过期，而非"用户未登录"
+    // refresh 接口自身不重试
     if (
       err instanceof ApiError &&
       err.status === 401 &&
+      hadToken &&
       !path.includes('/auth/refresh')
     ) {
       const newToken = await doRefresh();
       if (newToken) {
         return await doFetch(newToken);
       }
+      // refresh 失败，doRefresh 已调用 authFailureHandler，直接抛出
     }
     throw err;
   } finally {

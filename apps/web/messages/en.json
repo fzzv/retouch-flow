@@ -83,5 +83,83 @@
       "terms": "Terms",
       "contact": "Contact"
     }
+  },
+  "Projects": {
+    "title": "Projects",
+    "search": "Search projects...",
+    "tabs": {
+      "all": "All Projects",
+      "recent": "Recent",
+      "favorites": "Favorites",
+      "archived": "Archived"
+    },
+    "sort": {
+      "updatedAt": "Last Modified",
+      "createdAt": "Date Created",
+      "name": "Name"
+    },
+    "status": {
+      "ready": "Ready",
+      "processing": "Processing",
+      "failed": "Failed"
+    },
+    "card": {
+      "nodes": "{count} nodes",
+      "lastOp": "Last: {operation}",
+      "noOp": "No operations yet"
+    },
+    "menu": {
+      "open": "Open",
+      "rename": "Rename",
+      "favorite": "Add to Favorites",
+      "unfavorite": "Remove from Favorites",
+      "archive": "Archive",
+      "unarchive": "Unarchive",
+      "delete": "Delete"
+    },
+    "createModal": {
+      "title": "New Project",
+      "nameLabel": "Project Name",
+      "namePlaceholder": "Enter project name",
+      "coverLabel": "Cover Image (optional)",
+      "coverHint": "Supports JPG, PNG. Max 5MB.",
+      "create": "Create",
+      "cancel": "Cancel"
+    },
+    "deleteConfirm": {
+      "title": "Delete Project",
+      "content": "Are you sure you want to delete \"{name}\"? This action cannot be undone.",
+      "ok": "Delete",
+      "cancel": "Cancel"
+    },
+    "renameModal": {
+      "title": "Rename Project",
+      "nameLabel": "Project Name",
+      "namePlaceholder": "Enter new name",
+      "ok": "Save",
+      "cancel": "Cancel"
+    },
+    "empty": {
+      "title": "No projects yet",
+      "description": "Create your first project to get started"
+    },
+    "emptySearch": {
+      "title": "No results found",
+      "description": "Try adjusting your search or filters"
+    },
+    "sidebar": {
+      "workspace": "Workspace",
+      "all": "All Projects",
+      "recent": "Recent",
+      "favorites": "Favorites",
+      "archived": "Archived",
+      "tags": "Tags",
+      "comingSoon": "Coming soon"
+    },
+    "navbar": {
+      "newProject": "New Project",
+      "profile": "Profile",
+      "logout": "Log Out"
+    }
   }
 }

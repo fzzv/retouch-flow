@@ -14,13 +14,39 @@ datasource db {
 }
 
 model User {
-  id           String   @id @default(uuid())
-  email        String   @unique
-  passwordHash String   @map("password_hash")
+  id           String    @id @default(uuid())
+  email        String    @unique
+  passwordHash String    @map("password_hash")
   name         String?
-  avatarUrl    String?  @map("avatar_url")
-  createdAt    DateTime @default(now()) @map("created_at")
-  updatedAt    DateTime @updatedAt @map("updated_at")
+  avatarUrl    String?   @map("avatar_url")
+  createdAt    DateTime  @default(now()) @map("created_at")
+  updatedAt    DateTime  @updatedAt @map("updated_at")
+  projects     Project[]
 
   @@map("users")
+}
+
+enum ProjectStatus {
+  ready
+  processing
+  failed
+}
+
+model Project {
+  id            String        @id @default(uuid())
+  name          String        @db.VarChar(255)
+  status        ProjectStatus @default(ready)
+  coverUrl      String?       @map("cover_url") @db.VarChar(500)
+  thumbUrl      String?       @map("thumb_url") @db.VarChar(500)
+  isFavorite    Boolean       @default(false) @map("is_favorite")
+  isArchived    Boolean       @default(false) @map("is_archived")
+  nodeCount     Int           @default(0) @map("node_count")
+  lastOperation String?       @map("last_operation") @db.VarChar(255)
+  userId        String        @map("user_id")
+  user          User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt     DateTime      @default(now()) @map("created_at")
+  updatedAt     DateTime      @updatedAt @map("updated_at")
+
+  @@index([userId])
+  @@map("projects")
 }
