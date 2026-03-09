@@ -91,6 +91,10 @@ export async function updateProjectApi(id: string, data: UpdateProjectRequest): 
   });
 }
 
+export async function getProjectApi(id: string): Promise<Project> {
+  return httpClient<Project>(`/projects/${id}`);
+}
+
 export async function deleteProjectApi(id: string): Promise<void> {
   return httpClient<void>(`/projects/${id}`, {
     method: 'DELETE',

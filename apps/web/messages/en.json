@@ -161,5 +161,67 @@
       "profile": "Profile",
       "logout": "Log Out"
     }
+  },
+  "ImageNodes": {
+    "navbar": {
+      "backToProjects": "Back to Projects",
+      "uploadImage": "Upload Image",
+      "deleteProject": "Delete Project"
+    },
+    "panel": {
+      "title": "Node Details",
+      "noSelection": "Select a node to view details",
+      "status": "Status",
+      "type": "Type",
+      "updatedAt": "Updated",
+      "description": "Description",
+      "dimensions": "Dimensions",
+      "prompt": "Prompt",
+      "parameters": "Parameters",
+      "noDescription": "No description",
+      "edit": "Edit",
+      "export": "Export",
+      "delete": "Delete",
+      "recentActivity": "Recent Activity",
+      "nodeCreated": "Node created",
+      "nodeUpdated": "Node updated",
+      "typeOriginal": "Original",
+      "typeAiEdit": "AI Edit"
+    },
+    "status": {
+      "pending": "Pending",
+      "processing": "Processing",
+      "done": "Done",
+      "failed": "Failed"
+    },
+    "node": {
+      "original": "Original",
+      "aiEdit": "AI Edit",
+      "edit": "Edit"
+    },
+    "compare": {
+      "title": "Compare",
+      "before": "Before",
+      "after": "After"
+    },
+    "deleteConfirm": {
+      "title": "Delete Node",
+      "content": "Are you sure you want to delete this node?",
+      "hasChildren": "This node has child nodes. Please delete child nodes first.",
+      "ok": "Delete",
+      "cancel": "Cancel"
+    },
+    "uploadModal": {
+      "title": "Upload Image",
+      "hint": "Supports JPG, PNG. Max 10MB.",
+      "description": "Description (optional)",
+      "descriptionPlaceholder": "Enter image description",
+      "upload": "Upload",
+      "cancel": "Cancel"
+    },
+    "empty": {
+      "title": "No image nodes yet",
+      "description": "Upload your first image to get started"
+    }
   }
 }

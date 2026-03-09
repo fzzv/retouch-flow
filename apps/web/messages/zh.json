@@ -161,5 +161,67 @@
       "profile": "个人资料",
       "logout": "退出登录"
     }
+  },
+  "ImageNodes": {
+    "navbar": {
+      "backToProjects": "返回项目列表",
+      "uploadImage": "上传图片",
+      "deleteProject": "删除项目"
+    },
+    "panel": {
+      "title": "节点详情",
+      "noSelection": "选择一个节点查看详情",
+      "status": "状态",
+      "type": "类型",
+      "updatedAt": "更新时间",
+      "description": "描述",
+      "dimensions": "尺寸",
+      "prompt": "提示词",
+      "parameters": "参数",
+      "noDescription": "暂无描述",
+      "edit": "编辑",
+      "export": "导出",
+      "delete": "删除",
+      "recentActivity": "近期活动",
+      "nodeCreated": "节点已创建",
+      "nodeUpdated": "节点已更新",
+      "typeOriginal": "原始图片",
+      "typeAiEdit": "AI 编辑"
+    },
+    "status": {
+      "pending": "等待中",
+      "processing": "处理中",
+      "done": "已完成",
+      "failed": "失败"
+    },
+    "node": {
+      "original": "原始图片",
+      "aiEdit": "AI 编辑",
+      "edit": "编辑"
+    },
+    "compare": {
+      "title": "对比",
+      "before": "修改前",
+      "after": "修改后"
+    },
+    "deleteConfirm": {
+      "title": "删除节点",
+      "content": "确定要删除此节点吗？",
+      "hasChildren": "该节点存在子节点，请先删除子节点。",
+      "ok": "删除",
+      "cancel": "取消"
+    },
+    "uploadModal": {
+      "title": "上传图片",
+      "hint": "支持 JPG、PNG 格式，最大 10MB。",
+      "description": "描述（可选）",
+      "descriptionPlaceholder": "请输入图片描述",
+      "upload": "上传",
+      "cancel": "取消"
+    },
+    "empty": {
+      "title": "还没有图片节点",
+      "description": "上传第一张图片开始使用"
+    }
   }
 }

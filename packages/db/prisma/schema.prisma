@@ -47,6 +47,44 @@ model Project {
   createdAt     DateTime      @default(now()) @map("created_at")
   updatedAt     DateTime      @updatedAt @map("updated_at")
 
+  imageNodes ImageNode[]
+
   @@index([userId])
   @@map("projects")
+}
+
+enum ImageNodeStatus {
+  pending
+  processing
+  done
+  failed
+}
+
+enum ImageNodeType {
+  original
+  ai_edit
+}
+
+model ImageNode {
+  id          String          @id @default(uuid())
+  projectId   String          @map("project_id")
+  project     Project         @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  parentId    String?         @map("parent_id")
+  parent      ImageNode?      @relation("NodeTree", fields: [parentId], references: [id], onDelete: Restrict)
+  children    ImageNode[]     @relation("NodeTree")
+  type        ImageNodeType   @default(original)
+  status      ImageNodeStatus @default(done)
+  imageUrl    String?         @map("image_url") @db.VarChar(500)
+  thumbUrl    String?         @map("thumb_url") @db.VarChar(500)
+  description String?         @db.VarChar(500)
+  prompt      String?         @db.Text
+  parameters  String?         @db.Text // JSON string for AI parameters
+  width       Int?
+  height      Int?
+  createdAt   DateTime        @default(now()) @map("created_at")
+  updatedAt   DateTime        @updatedAt @map("updated_at")
+
+  @@index([projectId])
+  @@index([parentId])
+  @@map("image_nodes")
 }

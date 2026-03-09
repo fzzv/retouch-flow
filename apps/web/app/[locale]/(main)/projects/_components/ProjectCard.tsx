@@ -6,6 +6,7 @@ import { cn } from '@retouch-flow/utils';
 import { Dropdown } from '@retouch-flow/ui/dropdown';
 import { Modal } from '@retouch-flow/ui/modal';
 import { useProjectsStore } from '@/stores/projects.store';
+import { useRouter } from '@/i18n/navigation';
 import type { Project } from '@/lib/api/projects';
 
 function StatusBadge({ status }: { status: Project['status'] }) {
@@ -37,6 +38,11 @@ export default function ProjectCard({
 }) {
   const t = useTranslations('Projects');
   const { deleteProject, toggleFavorite, updateProject } = useProjectsStore();
+  const router = useRouter();
+
+  const handleOpen = () => {
+    router.push(`/projects/${project.id}`);
+  };
 
   const handleDelete = () => {
     Modal.confirm({
@@ -54,7 +60,7 @@ export default function ProjectCard({
       key: 'open',
       label: t('menu.open'),
       icon: <FolderOpen className="size-4" />,
-      onSelect: () => {},
+      onSelect: handleOpen,
     },
     {
       key: 'rename',
@@ -85,7 +91,10 @@ export default function ProjectCard({
   ];
 
   return (
-    <div className="group relative flex flex-col overflow-hidden rounded-xl border border-base-300 bg-base-100 shadow-sm transition hover:shadow-md">
+    <div
+      className="group relative flex flex-col overflow-hidden rounded-xl border border-base-300 bg-base-100 shadow-sm transition hover:shadow-md cursor-pointer"
+      onClick={handleOpen}
+    >
       {/* 封面 */}
       <div className="relative aspect-video w-full overflow-hidden bg-base-300">
         {project.thumbUrl ? (
@@ -114,6 +123,7 @@ export default function ProjectCard({
               type="button"
               className="btn btn-ghost btn-xs opacity-0 transition group-hover:opacity-100"
               aria-label="Project menu"
+              onClick={(e) => e.stopPropagation()}
             >
               <MoreHorizontal className="size-4" />
             </button>

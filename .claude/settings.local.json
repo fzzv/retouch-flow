@@ -10,7 +10,10 @@
       "Bash(find:*)",
       "Bash(pnpm build:*)",
       "Bash(pnpm lint:*)",
-      "Bash(pnpm check-types:*)"
+      "Bash(pnpm check-types:*)",
+      "Bash(npx prisma:*)",
+      "Bash(npx nest:*)",
+      "Bash(npx tsc:*)"
     ]
   }
 }
